@@ -1,0 +1,13 @@
+{
+  "name": "loan-glossary-map",
+  "description": "Plain-English loan term definitions from Loans Plainly with links to glossary pages and related guides.",
+  "aboutUrl": "https://www.loansplainly.com",
+  "topics": [
+    "loans",
+    "apr",
+    "loan-terms",
+    "financial-education",
+    "glossary",
+    "loansplainly"
+  ]
+}

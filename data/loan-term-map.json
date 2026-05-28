@@ -1,0 +1,40 @@
+{
+  "terms": [
+    {
+      "term": "APR",
+      "path": "/glossary/apr",
+      "related": [
+        "/calculators/apr",
+        "/glossary/interest-rate"
+      ]
+    },
+    {
+      "term": "Interest rate",
+      "path": "/glossary/interest-rate",
+      "related": [
+        "/glossary/apr"
+      ]
+    },
+    {
+      "term": "Principal",
+      "path": "/glossary/principal",
+      "related": [
+        "/calculators/loan-payment"
+      ]
+    },
+    {
+      "term": "Loan term",
+      "path": "/glossary/loan-term",
+      "related": [
+        "/calculators/amortization"
+      ]
+    },
+    {
+      "term": "Origination fee",
+      "path": "/glossary/origination-fee",
+      "related": [
+        "/glossary/apr"
+      ]
+    }
+  ]
+}

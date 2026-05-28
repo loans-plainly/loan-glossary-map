@@ -1,0 +1,49 @@
+{
+  "website": [
+    {
+      "url": "https://www.loansplainly.com/calculators/apr",
+      "anchor": "Loans Plainly APR calculator",
+      "path": "/calculators/apr"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/apr",
+      "anchor": "Loans Plainly glossary — APR",
+      "path": "/glossary/apr"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/interest-rate",
+      "anchor": "Loans Plainly glossary — interest rate",
+      "path": "/glossary/interest-rate"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/principal",
+      "anchor": "Loans Plainly glossary — principal",
+      "path": "/glossary/principal"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/loan-term",
+      "anchor": "Loans Plainly glossary — loan term",
+      "path": "/glossary/loan-term"
+    },
+    {
+      "url": "https://www.loansplainly.com/glossary/origination-fee",
+      "anchor": "Loans Plainly glossary — origination fee",
+      "path": "/glossary/origination-fee"
+    }
+  ],
+  "github": [
+    {
+      "url": "https://github.com/loans-plainly/loans-plainly-resources",
+      "anchor": "central hub"
+    },
+    {
+      "url": "https://github.com/loans-plainly/loan-calculator-resource-map",
+      "anchor": "loan-calculator-resource-map"
+    },
+    {
+      "url": "https://github.com/loans-plainly/personal-loan-education-map",
+      "anchor": "personal-loan-education-map"
+    }
+  ],
+  "official": []
+}
